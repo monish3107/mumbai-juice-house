@@ -1,0 +1,282 @@
+mumbai juice house prd
+
+Juices:
+Amla Juice
+₹70.00
+Watermelon Juice
+₹90.00
+Sikandar Sarbat Juice
+₹70.00
+Pomegranate Juice
+₹140.00
+Pineapple Anar Juice
+₹170.00
+Pineapple Juice
+₹110.00
+Orange Juice
+₹140.00
+Mulberry Juice
+₹190.00
+Mosambi Juice
+₹110.00
+Muskmelon Juice
+₹80.00
+Maramari Juice
+₹140.00
+Litchi Juice
+₹250.00
+Kokam Juice
+₹70.00
+Kiwi Juice
+₹190.00
+Grapes Juice
+₹190.00
+Guava Juice
+₹100.00
+Ginger Lemon Juice
+₹70.00
+Ganga Jamuna Juice
+₹140.00
+Fresh Lemon Juice
+₹50.00
+Dhadkan Juice
+₹180.00
+Dragon Juice
+₹190.00
+Chiku Juice
+₹110.00
+Cocktail Juice
+₹140.00
+Carrot Juice
+₹70.00
+Beetroot Juice
+₹70.00
+Barry Berry Juice
+₹220.00
+Blackberry Juice
+₹270.00
+Apple Juice
+₹120.00
+All India Juice
+₹100.00
+Watermelon Anar Juice
+₹180.00
+ABC Juice
+₹160.00
+
+
+Drinks (Beverages):
+Chocolate Crush Chocolate Milkshake
+₹170.00
+Chikku Oreo Chocolate Milkshake
+₹170.00
+Chikku Chocolate Milkshake
+₹180.00
+Banana Chocolate Milkshake
+₹170.00
+Vanilla Milkshake
+₹180.00
+Strawberry Vanilla Milkshake
+₹250.00
+Rose Vanilla Milkshake
+₹110.00
+Peach Vanilla Milkshake
+₹250.00
+Oreo Vanilla Milkshake
+₹170.00
+Kiwi Vanilla Milkshake
+₹250.00
+Kesar Vanilla Milkshake
+₹110.00
+Kaju Vanilla Milkshake
+₹290.00
+Kaju Anjeer Vanilla Milkshake
+₹300.00
+Guava Vanilla Milkshake
+₹180.00
+Dry Fruits Vanilla Milkshake
+₹320.00
+Dates Vanilla Milkshake
+₹250.00
+Custard Apple Vanilla Milkshake
+₹290.00
+Coffee Vanilla Milkshake
+₹140.00
+Chikku Vanilla Milkshake
+₹170.00
+Butterscotch Vanilla Milkshake
+₹120.00
+Banana Vanilla Milkshake
+₹180.00
+Avocado Vanilla Milkshake
+₹270.00
+Apple Vanilla Milkshake
+₹180.00
+Anjeer Dry Fruits Vanilla Milkshake
+₹270.00
+Anjeer Vanilla Milkshake
+₹250.00
+Watermelon Milkshake
+₹140.00
+Strawberry Milkshake
+₹180.00
+Rasmalai Milkshake
+₹170.00
+Coffee Crush Chocolate Milkshake
+₹140.00
+Rabdi Malai Milkshake
+₹170.00
+Custard Apple Chocolate Milkshake
+₹280.00
+Dry Fruit Chocolate Milkshake
+₹300.00
+Pineapple Kiwi Crush
+₹220.00
+Orange Crush
+₹220.00
+Mosambi Crush
+₹140.00
+Kiwi Guava Crush
+₹220.00
+Kiwi Crush
+₹220.00
+Guava Pineapple Crush
+₹220.00
+Guava Crush
+₹170.00
+Blue Coracao Soda
+₹110.00
+Panhe Soda Mocktail
+(Non Alcoholic)
+₹110.00
+Kairi Panhe Soda
+₹110.00
+Guava Soda
+₹110.00
+Kala Khatta Soda
+₹110.00
+Jeera Masala Soda
+₹110.00
+Fresh Lemon Mint Soda
+₹60.00
+Fresh Lemon Soda
+₹50.00
+Watermelon Mojito
+(Non Alcoholic)
+₹140.00
+Orange Mojito
+(Non Alcoholic)
+₹140.00
+Guava Mojito
+(Non Alcoholic)
+₹140.00
+Mosambi Blossom
+₹160.00
+Orange Blossom
+₹160.00
+Watermelon Blossom
+₹190.00
+Pineapple Blossom
+₹140.00
+Anjeer Cream Milkshake
+₹350.00
+Strawberry Cream Milkshake
+₹270.00
+Custard Apple Cream Milkshake
+₹350.00
+Vanilla Chocolate Milkshake
+₹250.00
+Strawberry Dry Chocolate Milkshake
+₹280.00
+Kaju Anjeer Chocolate Milkshake
+₹280.00
+Custard Apple Dry Chocolate Milkshake
+₹300.00
+Pineapple Milkshake
+₹140.00
+Papaya Milkshake
+₹130.00
+Dry Anjeer Milkshake
+₹270.00
+Apple Milkshake
+₹140.00
+Oreo Chocolate Milkshake
+₹130.00
+Muskmelon Milkshake
+₹140.00
+Mulberry Milkshake
+₹270.00
+Kiwi Milkshake
+₹220.00
+Kaju Milkshake
+₹250.00
+Kaju Anjeer Milkshake
+₹250.00
+Keshar Pista Milkshake
+₹170.00
+Guava Milkshake
+₹140.00
+Grapes Milkshake
+₹220.00
+Dry Fruits Milkshake
+₹270.00
+Pineapple Crush
+₹140.00
+Dragon Milkshake
+₹250.00
+Custard Apple Banana Milkshake
+₹230.00
+Custard Apple Milkshake
+₹220.00
+Cold Coffee Milkshake
+₹110.00
+Cocktail Milkshake
+₹160.00
+Chocolate Milkshake
+₹140.00
+Chiku Milkshake
+₹120.00
+Banana Dates Milkshake
+₹220.00
+Banana Avocado Milkshake
+₹220.00
+Banana Milkshake
+₹90.00
+Badam Milkshake
+₹250.00
+Berry Berry Milkshake
+₹270.00
+Avocado Milkshake
+₹240.00
+Dates Milkshake
+₹220.00
+Watermelon Crush
+₹140.00
+Mango Vanilla Milkshake
+₹250.00
+Mango Cream Milkshake
+₹350.00
+Peach Milkshake
+₹220.00
+Wet Anjeer Milkshake
+₹210.00
+Mango Mastani
+₹270.00
+Mango Milkshake
+₹220.00
+Litchi Milkshake
+₹270.00
+KitKat Milkshake
+₹220.00
+Coconut Punch Milkshake
+₹170.00
+Coconut Crunch Milkshake
+₹180.00
+
+
+Address:
+Vaibhav laxmi crown 83, Shiv Smruti Society, Shop No.04, Tagore Nagar Rd, Ashok Nagar, Vikhroli East, Mumbai, Maharashtra 400083
+
+phone:
+08692989239
+
